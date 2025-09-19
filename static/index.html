@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en" style="transform: perspective(1000px) rotateX(5deg);">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌀 Welcome to the Interdimensional Vortex of Confusion 🌀</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Creepster&family=Bungee+Shade&family=Orbitron:wght@400;900&display=swap');
+        
+        * { 
+            box-sizing: border-box; 
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><circle cx="10" cy="10" r="8" fill="%23ff00ff" opacity="0.5"/></svg>'), auto;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00, #ff0000);
+            background-size: 400% 400%;
+            animation: psychedelicBg 3s ease infinite;
+            font-family: 'Orbitron', monospace;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+        }
+        
+        @keyframes psychedelicBg {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .chaos-container {
+            position: relative;
+            z-index: 10;
+            transform-style: preserve-3d;
+        }
+        
+        .floating-text {
+            position: absolute;
+            font-size: 2rem;
+            color: #fff;
+            text-shadow: 0 0 20px currentColor;
+            animation: float 4s ease-in-out infinite;
+            z-index: 1000;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-20px) rotate(90deg); }
+            50% { transform: translateY(0) rotate(180deg); }
+            75% { transform: translateY(20px) rotate(270deg); }
+        }
+        
+        .title {
+            text-align: center;
+            font-family: 'Bungee Shade', cursive;
+            font-size: clamp(1rem, 8vw, 4rem);
+            color: #fff;
+            margin: 2rem 0;
+            text-shadow: 0 0 30px #ff00ff, 0 0 60px #00ffff;
+            animation: pulse 2s infinite, wiggle 0.5s infinite;
+            transform: perspective(500px) rotateX(15deg);
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+        
+        @keyframes wiggle {
+            0%, 100% { transform: perspective(500px) rotateX(15deg) rotate(0deg); }
+            25% { transform: perspective(500px) rotateX(15deg) rotate(-2deg); }
+            75% { transform: perspective(500px) rotateX(15deg) rotate(2deg); }
+        }
+        
+        .content-box {
+            background: rgba(0, 0, 0, 0.8);
+            border: 3px solid #ff00ff;
+            border-radius: 20px;
+            margin: 2rem;
+            padding: 2rem;
+            box-shadow: 0 0 50px #00ffff, inset 0 0 20px rgba(255, 0, 255, 0.3);
+            animation: boxFloat 6s ease-in-out infinite;
+            transform-origin: center;
+        }
+        
+        @keyframes boxFloat {
+            0%, 100% { transform: rotateZ(0deg) scale(1); }
+            33% { transform: rotateZ(2deg) scale(1.05); }
+            66% { transform: rotateZ(-2deg) scale(0.95); }
+        }
+        
+        .glitch-text {
+            font-family: 'Creepster', cursive;
+            font-size: 1.5rem;
+            color: #00ff00;
+            animation: glitch 1s infinite;
+            text-align: center;
+        }
+        
+        @keyframes glitch {
+            0% { 
+                text-shadow: 2px 0 #ff0000, -2px 0 #00ffff;
+                transform: translate(0);
+            }
+            10% { 
+                text-shadow: -2px 0 #ff0000, 2px 0 #00ffff;
+                transform: translate(-1px, 1px);
+            }
+            20% { 
+                text-shadow: 2px 0 #ff0000, -2px 0 #00ffff;
+                transform: translate(1px, -1px);
+            }
+            30% {
+                text-shadow: -2px 0 #ff0000, 2px 0 #00ffff;
+                transform: translate(0);
+            }
+            100% { 
+                text-shadow: 2px 0 #ff0000, -2px 0 #00ffff;
+                transform: translate(0);
+            }
+        }
+        
+        .spinning-emoji {
+            display: inline-block;
+            animation: spin 2s linear infinite;
+            font-size: 3rem;
+            margin: 0 10px;
+        }
+        
+        @keyframes spin {
+            from { transform: rotateY(0deg); }
+            to { transform: rotateY(360deg); }
+        }
+        
+        .matrix-rain {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.3;
+        }
+        
+        .matrix-char {
+            position: absolute;
+            color: #00ff00;
+            font-family: monospace;
+            animation: matrix-fall linear infinite;
+            font-size: 1rem;
+        }
+        
+        @keyframes matrix-fall {
+            from {
+                transform: translateY(-100vh);
+                opacity: 1;
+            }
+            to {
+                transform: translateY(100vh);
+                opacity: 0;
+            }
+        }
+        
+        .impossible-button {
+            background: linear-gradient(45deg, #ff0000, #00ff00, #0000ff);
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            color: white;
+            border-radius: 50px;
+            cursor: pointer;
+            animation: impossible 3s infinite;
+            font-family: 'Orbitron', monospace;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            overflow: hidden;
+            margin: 1rem;
+        }
+        
+        @keyframes impossible {
+            0% { transform: scale(1) rotateZ(0deg); box-shadow: 0 0 20px #ff0000; }
+            33% { transform: scale(1.1) rotateZ(120deg); box-shadow: 0 0 20px #00ff00; }
+            66% { transform: scale(0.9) rotateZ(240deg); box-shadow: 0 0 20px #0000ff; }
+            100% { transform: scale(1) rotateZ(360deg); box-shadow: 0 0 20px #ff0000; }
+        }
+        
+        .impossible-button::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
+            transform: rotate(45deg);
+            animation: shine 2s infinite;
+        }
+        
+        @keyframes shine {
+            0% { transform: rotate(45deg) translateX(-100%); }
+            100% { transform: rotate(45deg) translateX(100%); }
+        }
+        
+        .countdown {
+            font-family: 'Orbitron', monospace;
+            font-size: 2rem;
+            color: #ff0000;
+            text-align: center;
+            margin: 2rem 0;
+            text-shadow: 0 0 20px #ff0000;
+        }
+        
+        .warning {
+            background: rgba(255, 255, 0, 0.1);
+            border: 2px dashed #ffff00;
+            padding: 1rem;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+            color: #ffff00;
+            text-align: center;
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0.3; }
+        }
+        
+        .hidden-message {
+            position: fixed;
+            bottom: -100px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.9);
+            color: #00ff00;
+            padding: 10px;
+            border-radius: 10px;
+            font-family: monospace;
+            transition: bottom 0.5s;
+            z-index: 1000;
+        }
+        
+        .upside-down {
+            transform: rotate(180deg);
+            margin: 2rem 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="matrix-rain" id="matrixRain"></div>
+    
+    <div class="floating-text" style="top: 10%; left: 5%;">🌟</div>
+    <div class="floating-text" style="top: 20%; right: 10%;">🔮</div>
+    <div class="floating-text" style="top: 70%; left: 15%;">🌈</div>
+    <div class="floating-text" style="bottom: 10%; right: 5%;">⚡</div>
+    
+    <div class="chaos-container">
+        <h1 class="title">
+            🌀 WELCOME TO THE VOID 🌀
+        </h1>
+        
+        <div class="content-box">
+            <div class="glitch-text">
+                Y̷̰̅O̷̰̅Ṵ̷̅ ̷̰̅H̷̰̅A̷̰̅V̷̰̅Ḛ̷̅ ̷̰̅Ḛ̷̅N̷̰̅T̷̰̅Ḛ̷̅R̷̰̅Ḛ̷̅D̷̰̅ ̷̰̅T̷̰̅H̷̰̅Ḛ̷̅ ̷̰̅F̷̰̅O̷̰̅R̷̰̅B̷̰̅Ḭ̷̅D̷̰̅D̷̰̅Ḛ̷̅N̷̰̅ ̷̰̅R̷̰̅Ḛ̷̅A̷̰̅L̷̰̅M̷̰̅
+            </div>
+            
+            <p style="color: #fff; text-align: center; font-size: 1.1rem; line-height: 1.6;">
+                This website exists in <span class="spinning-emoji">🌀</span> seventeen different dimensions simultaneously 
+                <span class="spinning-emoji">🔄</span> and may cause temporal displacement or spontaneous enlightenment.
+            </p>
+            
+            <div class="warning">
+                ⚠️ WARNING: This page contains 47% more chaos than recommended by interdimensional safety standards ⚠️
+            </div>
+            
+            <div style="text-align: center;">
+                <button class="impossible-button" onclick="triggerChaos()">
+                    DO NOT CLICK THIS BUTTON
+                </button>
+                <button class="impossible-button" onclick="reverseReality()">
+                    REVERSE REALITY
+                </button>
+            </div>
+            
+            <div class="countdown" id="countdown">
+                Time until universe resets: <span id="timer">∞</span>
+            </div>
+            
+            <div class="upside-down" style="color: #00ffff; text-align: center;">
+                <h3>˙sᴉɥʇ ƃuᴉpɐǝɹ ǝɹɐ noʎ ǝɔuO</h3>
+                <p>˙ɹǝʌǝɹoɟ pǝƃuɐɥɔ ǝq llᴉʍ ǝɔuǝᴉɹǝdxǝ ɹnoʎ</p>
+            </div>
+            
+            <div style="text-align: center; margin: 2rem 0;">
+                <div style="display: inline-block; transform: rotateY(45deg); margin: 1rem;">
+                    <span style="font-size: 4rem;">🎭</span>
+                </div>
+                <div style="display: inline-block; transform: rotateX(90deg); margin: 1rem;">
+                    <span style="font-size: 4rem;">🎪</span>
+                </div>
+                <div style="display: inline-block; transform: rotateZ(45deg) scale(1.5); margin: 1rem;">
+                    <span style="font-size: 4rem;">🎨</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="hidden-message" id="hiddenMessage">
+        The cake is a lie, but the pie is real.
+    </div>
+    
+    <script>
+        // Matrix rain effect
+        function createMatrixRain() {
+            const rain = document.getElementById('matrixRain');
+            const chars = '01アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン';
+            
+            for (let i = 0; i < 100; i++) {
+                const char = document.createElement('div');
+                char.className = 'matrix-char';
+                char.textContent = chars[Math.floor(Math.random() * chars.length)];
+                char.style.left = Math.random() * 100 + '%';
+                char.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                char.style.animationDelay = Math.random() * 2 + 's';
+                rain.appendChild(char);
+            }
+        }
+        
+        // Chaos button function
+        function triggerChaos() {
+            document.body.style.transform = 'rotate(' + (Math.random() * 720 - 360) + 'deg) scale(' + (Math.random() * 2 + 0.5) + ')';
+            document.body.style.transition = 'transform 2s ease-in-out';
+            
+            setTimeout(() => {
+                document.body.style.transform = 'none';
+            }, 2000);
+            
+            // Show hidden message
+            document.getElementById('hiddenMessage').style.bottom = '20px';
+            setTimeout(() => {
+                document.getElementById('hiddenMessage').style.bottom = '-100px';
+            }, 3000);
+            
+            // Change page title randomly
+            const titles = [
+                '🌀 Reality.exe has stopped working',
+                '👾 You broke the internet',
+                '🎭 Welcome to the upside down',
+                '🔮 The matrix has you',
+                '⚡ Chaos level: MAXIMUM'
+            ];
+            document.title = titles[Math.floor(Math.random() * titles.length)];
+        }
+        
+        // Reverse reality function
+        function reverseReality() {
+            document.body.style.filter = 'invert(1) hue-rotate(180deg)';
+            document.body.style.transition = 'filter 1s';
+            
+            setTimeout(() => {
+                document.body.style.filter = 'none';
+            }, 3000);
+        }
+        
+        // Countdown timer with random numbers
+        function updateCountdown() {
+            const timer = document.getElementById('timer');
+            const randomTime = Math.floor(Math.random() * 9999) + 1;
+            timer.textContent = randomTime;
+        }
+        
+        // Random background color changes
+        function randomColorShift() {
+            const colors = ['#ff00ff', '#00ffff', '#ffff00', '#ff0000', '#00ff00', '#0000ff'];
+            const randomColors = colors.sort(() => Math.random() - 0.5).slice(0, 4);
+            document.body.style.background = `linear-gradient(${Math.random() * 360}deg, ${randomColors.join(', ')})`;
+        }
+        
+        // Initialize everything
+        window.addEventListener('load', function() {
+            createMatrixRain();
+            setInterval(updateCountdown, 500);
+            setInterval(randomColorShift, 3000);
+            
+            // Konami code easter egg
+            let konamiCode = '';
+            const correctCode = 'ArrowUpArrowUpArrowDownArrowDownArrowLeftArrowRightArrowLeftArrowRightKeyBKeyA';
+            
+            document.addEventListener('keydown', function(e) {
+                konamiCode += e.code;
+                if (konamiCode.length > correctCode.length) {
+                    konamiCode = konamiCode.slice(-correctCode.length);
+                }
+                
+                if (konamiCode === correctCode) {
+                    alert('🎉 CONGRATULATIONS! You have unlocked the secret of the universe: 42 🎉');
+                    document.body.style.animation = 'spin 1s ease-in-out';
+                }
+            });
+        });
+        
+        // Random cursor trail
+        document.addEventListener('mousemove', function(e) {
+            if (Math.random() > 0.9) {
+                const trail = document.createElement('div');
+                trail.style.position = 'fixed';
+                trail.style.left = e.clientX + 'px';
+                trail.style.top = e.clientY + 'px';
+                trail.style.width = '10px';
+                trail.style.height = '10px';
+                trail.style.background = `hsl(${Math.random() * 360}, 100%, 50%)`;
+                trail.style.borderRadius = '50%';
+                trail.style.pointerEvents = 'none';
+                trail.style.zIndex = '9999';
+                trail.style.animation = 'fade-out 1s forwards';
+                document.body.appendChild(trail);
+                
+                setTimeout(() => {
+                    document.body.removeChild(trail);
+                }, 1000);
+            }
+        });
+        
+        // Add fade-out animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fade-out {
+                from { opacity: 1; transform: scale(1); }
+                to { opacity: 0; transform: scale(0); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
